@@ -152,7 +152,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // Visitor Counter - Simple localStorage based counter
 function updateVisitorCount() {
     const visitorCountElement = document.getElementById('visitor-count');
-    const updateDateElement = document.getElementById('update-date');
 
     if (visitorCountElement) {
         // Get or initialize visitor count
@@ -188,12 +187,6 @@ function updateVisitorCount() {
         }, 20);
     }
 
-    // Update date to today
-    if (updateDateElement) {
-        const today = new Date();
-        const options = { year: 'numeric', month: 'long', day: 'numeric' };
-        updateDateElement.textContent = today.toLocaleDateString('en-US', options);
-    }
 }
 
 // Call on page load
